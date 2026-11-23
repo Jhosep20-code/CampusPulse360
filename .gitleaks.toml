@@ -1,0 +1,4 @@
+# Configuracion de gitleaks para CampusPulse 360.
+# Se extiende la configuracion por defecto. El codigo del proyecto se escanea completo.
+[extend]
+useDefault = true
